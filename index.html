@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Grade 10 Classmates System</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <style>
+        body { font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; background-color: #f8fafc; display: flex; justify-content: center; padding-top: 40px; }
+        .main-card { background: white; width: 550px; padding: 35px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid #e2e8f0; }
+        h2 { text-align: center; font-size: 22px; color: #1e293b; margin-bottom: 5px; display: flex; align-items: center; justify-content: center; gap: 8px; }
+        .sub { text-align: center; color: #64748b; font-size: 13px; margin-bottom: 25px; }
+        input { width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #e2e8f0; border-radius: 5px; box-sizing: border-box; outline: none; font-size: 14px; }
+        .btn-row { display: flex; gap: 10px; margin-bottom: 25px; margin-top: 5px; }
+        .btn-add { flex: 1; background: #3b82f6; color: white; border: none; padding: 12px; border-radius: 6px; cursor: pointer; font-weight: 600; font-size: 14px; }
+        .btn-show { flex: 1; background: #059669; color: white; border: none; padding: 12px; border-radius: 6px; cursor: pointer; font-weight: 600; font-size: 14px; }
+        .list-area { background: #fcfcfc; border: 1px solid #f1f5f9; border-radius: 8px; padding: 20px; }
+        .list-header { font-weight: bold; font-size: 14px; margin-bottom: 12px; color: #334155; display: flex; align-items: center; gap: 8px; }
+        #output-list { font-size: 13px; color: #475569; line-height: 1.8; white-space: pre-wrap; }
+    </style>
+</head>
+<body>
+    <div class="main-card">
+        <h2>📘 Grade 10 Classmates System</h2>
+        <div class="sub">Add and view your classmates easily</div>
+        
+        <input type="text" id="name" placeholder="Name">
+        <input type="text" id="section" placeholder="Section">
+        <input type="text" id="subject" placeholder="Favorite Subject">
+        
+        <div class="btn-row">
+            <button py-click="add_classmate" class="btn-add">Add Classmate</button>
+            <button py-click="show_list" class="btn-show">Show List</button>
+        </div>
+
+        <div class="list-area">
+            <div class="list-header">📋 Classmate List</div>
+            <div id="output-list">Click "Show List" to view classmates...</div>
+        </div>
+    </div>
+    <script type="py" src="./main.py" config='{"fetch": [{"files": ["./main.py"]}]}'></script>
+</body>
+</html>
